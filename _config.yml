@@ -1,4 +1,4 @@
-﻿# The Site Configuration
+# The Site Configuration
 
 # Import the theme
 theme: jekyll-theme-chirpy
@@ -20,7 +20,7 @@ tagline: Finance Analyst · FP&A · Fintech Builder # it will display as the sub
 
 description: >- # used by seo meta and the atom feed
   Notes and projects on financial modeling, FP&A, Bloomberg BQL, Power BI, and fintech
-  by Anjani Kumar Mishra (AKM) — Finance Analyst based in Hyderabad, India.
+  by Anjani Kumar Mishra (AKM)  -  Finance Analyst based in Hyderabad, India.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -86,8 +86,8 @@ pageviews:
 #
 # Available options:
 #
-#     light — Use the light color scheme
-#     dark — Use the dark color scheme
+#     light  -  Use the light color scheme
+#     dark  -  Use the dark color scheme
 #
 theme_mode: # [light | dark]
 
