@@ -1,0 +1,209 @@
+﻿---
+---
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* ===== AKM brand refresh ===== */
+:root {
+  --akm-accent: #0f766e;
+  --akm-accent-2: #1d4ed8;
+  --akm-accent-soft: rgba(15, 118, 110, 0.12);
+}
+
+html[data-mode='light'] {
+  --link-color: #0f766e;
+  --sidebar-active-color: #0f766e;
+  --toc-highlight: #0f766e;
+  --btn-backtotop-color: #0f766e;
+  --btn-backtotop-border-color: #d7e7e5;
+  --bookmark-color: #0f766e;
+  --site-title-color: #0f2f2c;
+  --site-subtitle-color: #4b6470;
+}
+
+html[data-mode='dark'] {
+  --link-color: #5eead4;
+  --sidebar-active-color: #5eead4;
+  --toc-highlight: #5eead4;
+  --btn-backtotop-color: #5eead4;
+  --btn-backtotop-border-color: #1f3a38;
+  --bookmark-color: #5eead4;
+  --site-title-color: #eafaf7;
+  --site-subtitle-color: #9fb8b5;
+}
+
+/* Sidebar / profile */
+#sidebar {
+  background: linear-gradient(180deg, rgba(15, 118, 110, 0.08) 0%, rgba(29, 78, 216, 0.04) 100%);
+}
+
+#sidebar .site-title {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+#sidebar .site-subtitle {
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+#avatar {
+  border: 3px solid rgba(15, 118, 110, 0.25);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+}
+
+/* Home hero */
+.akm-hero {
+  margin: 0 0 1.5rem;
+  padding: 1.75rem 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid var(--main-border-color);
+  background:
+    radial-gradient(1200px 400px at -10% -20%, rgba(15, 118, 110, 0.18), transparent 60%),
+    radial-gradient(800px 300px at 110% 0%, rgba(29, 78, 216, 0.14), transparent 55%),
+    var(--card-bg);
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.04);
+}
+
+.akm-hero .eyebrow {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--link-color);
+  background: var(--akm-accent-soft);
+}
+
+.akm-hero h1 {
+  margin: 0 0 0.6rem;
+  font-size: 2rem;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.akm-hero p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--text-muted-color);
+  max-width: 52rem;
+}
+
+.akm-hero .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.akm-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 0.7rem;
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none !important;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.akm-btn:hover {
+  transform: translateY(-1px);
+}
+
+.akm-btn-primary {
+  color: #fff !important;
+  background: #0f766e;
+  box-shadow: 0 6px 16px rgba(15, 118, 110, 0.22);
+}
+
+.akm-btn-primary:hover {
+  background: #115e59;
+}
+
+.akm-btn-secondary {
+  color: var(--text-color) !important;
+  background: var(--main-bg);
+  border-color: var(--main-border-color);
+}
+
+.akm-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.akm-pill {
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted-color);
+  background: var(--main-bg);
+  border: 1px solid var(--main-border-color);
+}
+
+/* Cards and content */
+#post-list .card {
+  border-radius: 1rem;
+  border: 1px solid var(--main-border-color);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.03);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+#post-list .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+}
+
+#post-list .card .card-title {
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.post-preview:hover .card-title {
+  color: var(--link-color) !important;
+}
+
+/* Post/page typography */
+.content h2,
+.content h3 {
+  font-weight: 750;
+  letter-spacing: -0.01em;
+}
+
+.content a:not(.img-link) {
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+}
+
+blockquote {
+  border-left-color: var(--link-color);
+}
+
+/* Topbar/search polish */
+#topbar-wrapper {
+  backdrop-filter: saturate(120%) blur(6px);
+}
+
+@media (max-width: 768px) {
+  .akm-hero {
+    padding: 1.25rem 1rem;
+  }
+
+  .akm-hero h1 {
+    font-size: 1.65rem;
+  }
+}
